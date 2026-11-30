@@ -1,7 +1,7 @@
 {
   "id": "aOq9h60LWfZcjNXq",
   "createdAt": "2026-08-30T11:50:15.467Z",
-  "updatedAt": "2026-11-30T23:52:53.757Z",
+  "updatedAt": "2026-11-30T23:52:55.787Z",
   "challengerName": "美晴",
   "partnerName": "圭佑",
   "startDate": "2026-08-24",
@@ -960,9 +960,19 @@
         "rewardText": "食事1回"
       }
     },
-    "2026-11-29": {
+    "2026-11-28": {
       "count": 0,
-      "recordedAt": "2026-11-30T23:52:53.757Z",
+      "recordedAt": "2026-11-30T23:52:51.791Z",
+      "snapshot": {
+        "rule": "zero",
+        "limit": 0,
+        "pricePerCigarette": 500,
+        "rewardText": "食事1回"
+      }
+    },
+    "2026-11-30": {
+      "count": 0,
+      "recordedAt": "2026-11-30T23:52:55.787Z",
       "snapshot": {
         "rule": "zero",
         "limit": 0,
