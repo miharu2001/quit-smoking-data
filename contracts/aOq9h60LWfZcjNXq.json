@@ -1,7 +1,7 @@
 {
   "id": "aOq9h60LWfZcjNXq",
   "createdAt": "2026-08-30T11:50:15.467Z",
-  "updatedAt": "2026-12-14T23:56:01.651Z",
+  "updatedAt": "2026-12-14T23:56:04.103Z",
   "challengerName": "美晴",
   "partnerName": "圭佑",
   "startDate": "2026-08-24",
@@ -1090,9 +1090,9 @@
         "rewardText": "食事1回"
       }
     },
-    "2026-12-13": {
+    "2026-12-11": {
       "count": 0,
-      "recordedAt": "2026-12-14T23:56:01.651Z",
+      "recordedAt": "2026-12-14T23:56:04.103Z",
       "snapshot": {
         "rule": "zero",
         "limit": 0,
